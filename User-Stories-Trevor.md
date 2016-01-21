@@ -1,4 +1,4 @@
-* [Card] As a programmer, I want a card class that acts like normal playing cards so I can make card games with them<br>
+* [Card] As a programmer, I want a card class that acts like normal playing cards so I can make card games with them.<br>
 [Conversation] In order to make and play card games, we will need a utility like a card class so we can store data in them (ranks and suits). And provide behaviors (such as compareRank or sameSuit) that will simulate typical playing cards.<br>
 [Confirmation] We will compare some cards using compareRank and make sure higher ranks return true. We will also compare some cards using sameSuit and make sure it returns true when they are the same suit.
 * As a user, I want a move and a remove button that allows me to move cards to empty piles and remove cards from piles for Aces Up
