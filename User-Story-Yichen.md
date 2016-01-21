@@ -1,0 +1,3 @@
+Card: As a player, I want a move button on the screen so that I can put a top card into an empty space.
+Conversation: We need to check if the column is empty and if the card is at top, if so, move the card by input the position of the card and the column number.
+Confirmation: We can check this by clicking the move button and if the column is empty and the card we input is at top then it can be moved, but if the column is not empty or the card position we input is not at top then an alert can pop up.
