@@ -1,0 +1,2 @@
+* As a programmer, I want a card class that acts like normal playing cards so I can make card games with them
+* As a user, I want to a move and remove button that allows me to move cards to empty piles and remove cards from piles for Aces Up
