@@ -1,3 +1,4 @@
 * [Card] As a programmer, I want a card class that acts like normal playing cards so I can make card games with them.<br>
 [Conversation] In order to make and play card games, we will need a utility like a card class so we can store data in them (ranks and suits). And provide behaviors (such as compareRank or sameSuit) that will simulate typical playing cards.<br>
-[Confirmation] We will compare some cards using compareRank and make sure higher ranks return true. We will also compare some cards using sameSuit and make sure it returns true when they are the same suit.
+[Confirmation] We will compare some cards using compareRank and make sure higher ranks return true. We will also compare some cards using sameSuit and make sure it returns true when they are the same suit.<br>
+* [Card] As a user, I want a alert message that tells me my score so when I finish the game I can check how I did.
